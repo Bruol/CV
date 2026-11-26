@@ -100,7 +100,7 @@ function App() {
 
         <Section title="Personal Projects & Relevant Experience">
           <Entry title={<><a href="https://bruol.com/other/Porting_Unikraft_to_Raspberry_Pi_5.pdf" target="_blank" rel="noreferrer">Unikraft on Raspberry Pi 5</a>, ETH Semester Project, <a href="https://sectrs.ethz.ch/" target="_blank" rel="noreferrer">SECTRS</a></>} date="2026">
-            Ported the Unikraft unikernel to Raspberry Pi 5 and built a cache-safe kernel hot reload mechanism via OpenOCD and GDB
+            Ported the Unikraft unikernel (previously KVM/QEMU only) to Raspberry Pi 5: CPU bootstrapping, MMU and interrupt setup, GPIO and UART drivers in AArch64 and C
           </Entry>
           <Entry title={<><a href="https://flateroo.com/" target="_blank" rel="noreferrer">Flateroo</a>, Flat sharing platform, 1,000+ users</>} date="2024 - 2025">
             <ul>
