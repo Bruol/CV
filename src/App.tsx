@@ -105,7 +105,7 @@ function App() {
           <Entry title={<><a href="https://flateroo.com/" target="_blank" rel="noreferrer">Flateroo</a>, Flat sharing platform, 1,000+ users</>} date="2024 - 2025">
             <ul>
               <li>React Native application with real-time chat, video streaming infrastructure</li>
-              <li>Express, FFmpeg, HLS streaming, PostgreSQL, fly.io, PostHog, Sentry</li>
+              <li>Express, FFmpeg, HLS streaming, PostgreSQL, fly.io, S3, PostHog, Sentry</li>
             </ul>
           </Entry>
           <Entry title={<><a href="https://opendemocracy.ai/electomate" target="_blank" rel="noreferrer">OpenDemocracy</a>, RAG Powered Voting Advice for elections, 5,000+ users</>} date="2024" />
